@@ -1,0 +1,2 @@
+# Wireframes
+This app will consist of a single screen with game board, game controls, and navigation links to the Github, my LinkedIn. Game controls will include Start Game, as well as Play or Pause music button, movement control will be done with the keys WASD, W being forward, S backwards, A to the left and D to the right
