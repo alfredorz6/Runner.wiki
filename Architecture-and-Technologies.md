@@ -5,10 +5,10 @@ This project will be implemented with the following technologies:
 
 In addition to the entry file, there will be three scripts involved in this project:
 
-game.js: this script will handle the logic for creating and updating the necessary game elements and rendering them to the DOM.
+* **game.js:** this script will handle the logic for creating and updating the necessary game elements and rendering them to the DOM.
 
-Player.js: this script will handle player logic and movements.
+* **player.js:** this script will handle player logic and movements.
 
-Obstacles.js: this script will handle obstacles creation, speed and behaviour.
+* **obstacles.js:** this script will handle obstacles creation, speed and behaviour.
 
-particles.js: this script will handle some of the visual effects when moving like some dirt particles or a splash when falling in lava or water
+* **particles.js:** this script will handle some of the visual effects when moving like some dirt particles or a splash when falling in lava or water
