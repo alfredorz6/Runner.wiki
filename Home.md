@@ -5,4 +5,5 @@ Runner is a game based on the frogger game where you had to cross a street avoid
 
 ## About Links
 * [MVP List](https://github.com/alfredorz6/Runner/wiki/MVP-List)
+* [Wireframe](https://github.com/alfredorz6/Runner/wiki/Wireframe)
 * [Architectures and Technologies](https://github.com/alfredorz6/Runner/wiki/Architecture-and-Technologies)
